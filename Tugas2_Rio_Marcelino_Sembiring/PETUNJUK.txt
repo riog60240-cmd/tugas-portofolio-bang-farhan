@@ -1,0 +1,38 @@
+PORTOFOLIO RIO MARCELINO SEMBIRING
+================================
+
+TUGAS MANDIRI PRAKTIKUM PEMROGRAMAN WEB
+Materi: Bootstrap 5 Framework
+
+CARA MENJALANKAN
+1. Ekstrak file ZIP ke satu folder.
+2. Buka index.html menggunakan browser (Chrome, Edge, Firefox).
+3. Nyalakan koneksi internet agar Bootstrap 5 CSS dan JS Bundle dari CDN termuat.
+4. Coba menu hamburger pada layar HP dan tombol "Tampilkan Kontak".
+
+ISI FOLDER
+- index.html   : struktur halaman web
+- style.css    : CSS tambahan seperlunya
+- script.js    : interaksi tombol Bootstrap Alert dan navbar
+- assets/      : foto profil asli dan empat dokumentasi kegiatan asli Rio
+
+CATATAN
+- Identitas, pendidikan, minat, dan pengalaman di website ditulis berdasarkan informasi Rio.
+- Semua foto pada kartu pengalaman adalah dokumentasi asli yang dikirim Rio.
+- Dua foto asli ditampilkan berdampingan pada kartu Navigasi dan Survival.
+- HTML menggunakan grid Bootstrap (col-12 col-md-6 col-lg-4) di kartu pengalaman.
+- CSS dan JavaScript Bootstrap 5 menggunakan CDN seperti yang diperintahkan tugas.
+- Folder/ZIP ini menggunakan nama sementara berdasarkan nama mahasiswa.
+  Bila dosen mensyaratkan format NIM atau kelas, ganti nama folder/ZIP saat mengumpulkan.
+- Karena email dan WhatsApp ditampilkan di website, informasi tersebut akan dapat dilihat publik jika website dipublikasikan.
+
+CHECKLIST RUBRIK
+[x] Navbar sticky dan hamburger responsif
+[x] Hero, foto profil, nama lengkap, deskripsi, tombol CTA
+[x] About/Skills menggunakan Grid System
+[x] Tiga card pengalaman, foto, judul, deskripsi
+[x] Card: 1 per baris HP, 2 tablet, 3 desktop
+[x] Tombol JavaScript menampilkan Bootstrap Alert
+[x] CDN Bootstrap 5 CSS dan JS Bundle
+[x] CSS kustom untuk detail visual, layout utama Bootstrap
+[ ] Uji ulang di browser/perangkat Rio sebelum dikumpulkan

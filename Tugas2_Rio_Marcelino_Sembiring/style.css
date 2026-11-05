@@ -1,0 +1,62 @@
+/* CSS tambahan: untuk sentuhan warna, foto, dan detail visual.
+   Sebagian besar layout tetap memakai class Bootstrap 5. */
+:root {
+  --warna-utama: #176b82;
+  --warna-gelap: #203347;
+  --warna-lembut: #eff6f8;
+}
+
+html { scroll-behavior: smooth; }
+body { color: var(--warna-gelap); }
+section, header { scroll-margin-top: 86px; }
+
+.navbar-brand { color: var(--warna-gelap); font-size: 1.08rem; }
+.titik-brand { color: var(--warna-utama); }
+.nav-link { font-weight: 500; }
+.nav-link:hover { color: var(--warna-utama); }
+
+.hero { background: linear-gradient(125deg, #f3f9fb 0%, #fff 72%); }
+.label-kecil { color: var(--warna-utama); font-size: .77rem; font-weight: 700; letter-spacing: .10em; }
+h1, h2, h3, h4 { color: var(--warna-gelap); }
+.nama-utama { color: var(--warna-utama); }
+.deskripsi-hero { max-width: 580px; line-height: 1.75; }
+
+.btn-primary {
+  --bs-btn-bg: #176b82; --bs-btn-border-color: #176b82;
+  --bs-btn-hover-bg: #12546a; --bs-btn-hover-border-color: #12546a;
+  --bs-btn-active-bg: #0e4559; --bs-btn-active-border-color: #0e4559;
+}
+.btn-outline-primary {
+  --bs-btn-color: #176b82; --bs-btn-border-color: #176b82;
+  --bs-btn-hover-bg: #176b82; --bs-btn-hover-border-color: #176b82;
+  --bs-btn-active-bg: #12546a; --bs-btn-active-border-color: #12546a;
+}
+
+.wadah-foto {
+  max-width: 365px; padding: 12px; background-color: #dceef0;
+  border-radius: 24px; box-shadow: 15px 15px 0 #f4e5d6;
+}
+.foto-hero { display: block; width: 100%; height: 450px; object-fit: cover; object-position: center; border-radius: 15px; }
+
+.kartu-skill { background: #f2f7f8; border-radius: 14px; }
+.nomor-skill { color: var(--warna-utama); font-size: .88rem; font-weight: 700; }
+.bagian-proyek { background: #f6f9fb; }
+.kartu-proyek { border-radius: 16px; box-shadow: 0 6px 25px rgba(30, 58, 79, .07); }
+.gambar-proyek { width: 100%; height: 205px; object-fit: cover; }
+.label-kartu { color: var(--warna-utama); font-size: .73rem; font-weight: 700; letter-spacing: .06em; }
+.kartu-kontak { background-color: var(--warna-lembut); border-radius: 16px; }
+.kontak-teks { overflow-wrap: anywhere; }
+.kontak-teks a { color: #0d5f78; text-decoration: none; font-weight: 600; }
+.kontak-teks a:hover { text-decoration: underline; }
+.footer-akhir { background: var(--warna-gelap); color: #f2f7fa; }
+
+@media (max-width: 767.98px) {
+  .foto-hero { height: 400px; }
+  .wadah-foto { max-width: 315px; box-shadow: 10px 10px 0 #f4e5d6; }
+}
+
+/* Dua foto dokumentasi asli pada kartu survival. */
+.gambar-proyek-ganda { height: 205px; overflow: hidden; }
+.gambar-proyek-ganda img { min-width: 0; height: 100%; object-fit: cover; }
+.gambar-proyek-ganda img:first-child { object-position: center 53%; }
+.gambar-proyek-ganda img:last-child { object-position: center 45%; }
